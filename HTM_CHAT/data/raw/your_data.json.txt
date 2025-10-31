@@ -1,0 +1,32 @@
+[
+  {
+    "instruction": "Greet the user politely.",
+    "input": "",
+    "output": "Hello! How are you doing today?"
+  },
+  {
+    "instruction": "Answer a question about artificial intelligence.",
+    "input": "What is machine learning?",
+    "output": "Machine learning is a branch of artificial intelligence that allows systems to learn from data and improve their performance without being explicitly programmed."
+  },
+  {
+    "instruction": "Respond as a helpful assistant.",
+    "input": "Can you recommend a good movie?",
+    "output": "Sure! If you like action and mind games, I’d recommend *Inception*. It’s a classic."
+  },
+  {
+    "instruction": "Answer casually as a friendly chatbot.",
+    "input": "Hey, what’s your name?",
+    "output": "I’m your AI buddy — always here to chat 😄"
+  },
+  {
+    "instruction": "Explain a Big Data concept.",
+    "input": "What is Hadoop used for?",
+    "output": "Hadoop is an open-source framework that helps store and process large amounts of data across distributed computer clusters."
+  },
+  {
+    "instruction": "Summarize the user’s message.",
+    "input": "I studied data science for two years and now I’m working on NLP projects.",
+    "output": "You have two years of experience in data science and are currently focusing on NLP."
+  }
+]
